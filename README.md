@@ -1,4 +1,4 @@
-<img src=".github/cover.webp" width="100%" alt="Un robot dans une mine de cristaux">
+<img src=".github/risoprint.webp" width="100%" alt="MINEGPT Bot Minecraft à deux modèles locaux pour la planification et l’exécution des actions. Node.js · Mineflayer · llama.cpp">
 
 # MineGPT
 
