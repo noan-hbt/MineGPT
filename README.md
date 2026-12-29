@@ -1,3 +1,5 @@
+<img src=".github/cover.webp" width="100%" alt="A mining robot in a crystal cave">
+
 # MineGPT
 
 Minecraft bot (mineflayer) driven by small local LLMs (LiquidAI LFM2.5-350M "hands" + LFM3-1.7B "mind" on
@@ -27,3 +29,7 @@ data/     datasets and logs (not in git)
 .\start-mc.ps1     # local MC 1.21.11 server in mcserver/ (not in git)
 ```
 Python: `.venv\Scripts\python.exe` (torch, transformers). Node deps: `bot/`.
+
+## Related project
+
+[M2X](https://github.com/noan-hbt/m2x) explores a different approach using a 3B model and a Rust simulator.
